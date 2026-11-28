@@ -1,6 +1,8 @@
 # Gobble Run — The Great Thanksgiving Escape
 
-[![turkey-escape-game](https://make.fun/badge/turkey-escape-game)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/milsyful-hue/turkey-escape-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/milsyful-hue/turkey-escape-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A complete, original turkey escape game for the
 [make.fun bounty "Make the best turkey escape game"](https://make.fun/bounty/turkey-run-game-01)
